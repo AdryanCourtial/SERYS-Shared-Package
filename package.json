@@ -17,7 +17,8 @@
   "scripts": {
     "build": "tsc",
     "typecheck": "tsc --noEmit",
-    "prepack": "npm run build"
+    "prepack": "npm run build",
+    "release": "npm version patch && npm publish && git push --follow-tags"
   },
   "repository": {
     "type": "git",
